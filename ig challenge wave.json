@@ -1,0 +1,24 @@
+{
+    "id": 131578158,
+    "name": "ig challenge wave",
+    "author": "Cookie498",
+    "creators": ["Cookie498"],
+    "verifier": "loooookkk",
+    "verification": "https://www.youtube.com/watch?v=76-P2LyoJC0",
+    "percentToQualify": "100",
+    "password": "Bru just copy it",
+    "records": [
+        {
+            "user": "Ywuchud",
+            "link": "https://www.youtube.com/watch?v=PzBI_zacveI&t=72s",
+            "percent": 100,
+            "hz": "CBF"
+        },
+        {
+            "user": "Blendro",
+            "link": "https://www.youtube.com/watch?v=XUfNvWbcAgY",
+            "percent": 100,
+            "hz": "CBF"
+        }
+    ]
+}
