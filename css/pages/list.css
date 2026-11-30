@@ -141,11 +141,11 @@
     position: sticky;
     top: 0;
     z-index: 10;
-    box-shadow: 0 0 8px rgba(179, 157, 219, 0.15);
+    box-shadow: 0 0 10px rgba(179, 157, 219, 0.18);
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .page-list .list-container .list-search:focus {
     border-color: var(--color-primary);
-    box-shadow: 0 0 0 2px var(--color-primary), 0 0 16px rgba(179, 157, 219, 0.55);
+    box-shadow: 0 0 0 2px var(--color-primary), 0 0 20px rgba(179, 157, 219, 0.66);
 }
