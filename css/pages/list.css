@@ -159,9 +159,8 @@
 
 .page-list .list .level button .level-verifier {
     display: block;
-    font-family: 'Lexend Deca', sans-serif;
-    font-size: 0.85rem;
-    font-weight: 700;
+    font-size: 0.85rem !important;
+    font-weight: 700 !important;
     line-height: 1.2 !important;
     margin-top: 6px !important;
     opacity: 0.75;
