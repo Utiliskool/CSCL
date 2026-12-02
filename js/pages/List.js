@@ -38,7 +38,7 @@ export default {
 <td class="level" :class="{ 'active': selected == i, 'error': !level }">
     <button @click="selected = i">
         <span class="type-label-lg">{{ level?.name || \`Error (\${err}.json)\` }}</span>
-        <span v-if="level?.verifier" class="level-verifier ">Verified by {{ level.verifier }}</span>
+        <span v-if="level?.verifier" class="level-verifier type-label-md">Verified by {{ level.verifier }}</span>
     </button>
 </td>
                     </tr>
