@@ -157,8 +157,10 @@
 }
 
 .page-list .list .level button .level-verifier {
+    font-family: inherit;
     font-size: 0.85rem;
-    font-weight: 600;
+    font-weight: 700;
     opacity: 0.75;
 }
+
 
