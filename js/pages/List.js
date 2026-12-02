@@ -35,11 +35,12 @@ export default {
                             <p v-if="i + 1 <= 150" class="type-label-lg">#{{ i + 1 }}</p>
                             <p v-else class="type-label-lg">Legacy</p>
                         </td>
-                        <td class="level" :class="{ 'active': selected == i, 'error': !level }">
-                            <button @click="selected = i">
-                                <span class="type-label-lg">{{ level?.name || \`Error (\${err}.json)\` }}</span>
-                            </button>
-                        </td>
+<td class="level" :class="{ 'active': selected == i, 'error': !level }">
+    <button @click="selected = i">
+        <span class="type-label-lg">{{ level?.name || \`Error (\${err}.json)\` }}</span>
+        <span v-if="level?.verifier" class="level-verifier">Verified by {{ level.verifier }}</span>
+    </button>
+</td>
                     </tr>
                 </table>
                 <p v-else class="type-label-lg" style="padding: 1rem;">No matching levels found.</p>
