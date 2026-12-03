@@ -1,0 +1,19 @@
+{
+    "id": 127644708,
+    "name": "USKC Spam But Good",
+    "author": "AllOnRed777",
+    "creators": ["AllOnRed777"],
+    "verifier": "AllOnRed777",
+    "verification": "https://www.youtube.com/watch?v=T0sWDu2Op2U&t=8s",
+    "percentToQualify": "100",
+    "password": "Bru just copy it",
+    "records": [
+        {
+            "user": "Astroguy",
+            "link": "https://www.youtube.com/watch?v=xbdjeqevClM",
+            "percent": 100,
+            "hz": "CBF"
+        }
+    ]
+}       
+ 
