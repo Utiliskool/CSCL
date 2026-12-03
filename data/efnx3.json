@@ -8,5 +8,12 @@
     "percentToQualify": "100",
     "password": "Bru just copy it",
     "records": [
+        {
+            "user": "Util",
+            "link": "https://www.youtube.com/watch?v=WAN5oa76epg",
+            "percent": 100,
+            "hz": "CBF"
+        }
     ]
-}
+}       
+ 
