@@ -1,8 +1,5 @@
 import { round, score } from './score.js';
 
-/**
- * Path to directory containing `_list.json` and all levels
- */
 const dir = 'data';
 
 export async function fetchList() {
@@ -57,7 +54,6 @@ export async function fetchLeaderboard() {
             return;
         }
 
-        // Verification
         const verifier = Object.keys(scoreMap).find(
             (u) => u.toLowerCase() === level.verifier.toLowerCase(),
         ) || level.verifier;
@@ -65,6 +61,7 @@ export async function fetchLeaderboard() {
             verified: [],
             completed: [],
             progressed: [],
+            hardest: null,
         };
         const { verified } = scoreMap[verifier];
         verified.push({
@@ -73,6 +70,7 @@ export async function fetchLeaderboard() {
             score: score(rank + 1, 100, level.percentToQualify),
             link: level.verification,
         });
+        scoreMap[verifier].hardest ??= level.name;
 
         // Records
         level.records.forEach((record) => {
@@ -83,6 +81,7 @@ export async function fetchLeaderboard() {
                 verified: [],
                 completed: [],
                 progressed: [],
+                hardest: null,
             };
             const { completed, progressed } = scoreMap[user];
             if (record.percent === 100) {
@@ -92,6 +91,7 @@ export async function fetchLeaderboard() {
                     score: score(rank + 1, 100, level.percentToQualify),
                     link: record.link,
                 });
+                scoreMap[user].hardest ??= level.name;
                 return;
             }
 
@@ -105,7 +105,6 @@ export async function fetchLeaderboard() {
         });
     });
 
-    // Wrap in extra Object containing the user and total score
     const res = Object.entries(scoreMap).map(([user, scores]) => {
         const { verified, completed, progressed } = scores;
         const total = [verified, completed, progressed]
@@ -119,6 +118,5 @@ export async function fetchLeaderboard() {
         };
     });
 
-    // Sort by total score
     return [res.sort((a, b) => b.total - a.total), errs];
 }
