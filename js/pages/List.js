@@ -118,7 +118,7 @@ export default {
                         Achieved the record on the level that is listed on the site - please check the level ID before you submit a record.
                     </p>
                     <p>
-                        You must have non-edited clicks in your completions, if there is no click audio or edited clicks it will be invalidated 
+                        You must have non-edited clicks in your completions, if there is no click audio or edited clicks it will be invalidated.
                     </p>
                     <p>
                         The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. Everyplay records are exempt from this.
@@ -139,7 +139,7 @@ export default {
                         If you are caught for cheating completions you will be asked to show all mods when completing levels.
                     </p>
                     <p>
-                        It is recommended to show all mods after completing a level, this rule does not apply to list staff.
+                        It is recommended to show all mods after completing a level.
                     </p>                    
                 </div>
             </div>
