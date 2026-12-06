@@ -8,7 +8,6 @@
     "percentToQualify": 100,
     "password": "Alternating/CBF",
     "records": [
-       
         {
             "user": "AstroGuy",
             "link": "https://youtu.be/ioFULhcGl_M?is=RU_i4GZzJjyrY1IF",
@@ -24,6 +23,12 @@
         {
             "user": "Blessed",
             "link": "https://discord.com/channels/1420111313220403444/1491823933605806210/threads/1498700603746943028",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "Util",
+            "link": "https://youtu.be/BfmqvyqGV7Q",
             "hz": 240,
             "percent": 100
         }
