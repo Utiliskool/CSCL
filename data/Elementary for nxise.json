@@ -14,28 +14,34 @@
             "percent": 100,
             "hz": "CBF"
         },
-                {
+        {
             "user": "AstroGuy",
             "link": "https://spamchallengelist.com/uhmmmm%20no%20link",
             "percent": 100,
             "hz": "CBF"
         },
-                        {
+        {
             "user": "Blessed",
             "link": "https://discord.com/channels/1420111313220403444/1491823933605806210",
-            "hz": 240,
+            "hz": "CBF"
             "percent": 100
          },
-                        {
+         {
             "user": "Acidd",
             "link": "https://www.youtube.com/watch?v=EvG0MqwWAbU",
-            "hz": 240,
+            "hz": "CBF"
             "percent": 100
          },
-                                {
+         {
             "user": "Util",
             "link": "https://www.youtube.com/watch?v=X7ZSLDfAYeI",
-            "hz": 240,
+            "hz": "CBF"
+            "percent": 100
+         },
+         {
+            "user": "Squeeg",
+            "link": "",
+            "hz": "CBF"
             "percent": 100
          }
     ]
