@@ -13,6 +13,12 @@
             "link": "",
             "percent": 100,
             "hz": "CBF"
+        },
+        {
+            "user": "swiss",
+            "link": "",
+            "percent": 100,
+            "hz": "CBF"
         }
     ]
 }
