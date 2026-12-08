@@ -98,7 +98,9 @@ export default {
                         <p class="type-label-md">Website layout made by <a href="https://tsl.pages.dev/" target="_blank">TheShittyList</a></p>
                     </div>
                     <p>
-                        Welcome to the CSCL! A website ran by Util made for ranking the top hardest control spam challenges! This website is still underdevelopment so some elements may be unpolished or broken. NOTICE: DISCORD IS NOT THE OFFICIAL CSCL DISCORD DUE TO THE OWNER NOT BEING ABLE TO HAVE DISCORD, DO NOT ANNOY ANY STAFF INSIDE OF DISCORD AS THEY ARE NOT THE MAIN CSCL STAFF
+                        Welcome to the CSCL! A website ran by Util made for ranking the top hardest control spam challenges! This website is still underdevelopment so some elements may be unpolished or broken.
+                    <p>
+                        NOTICE: DISCORD IS NOT THE OFFICIAL CSCL DISCORD DUE TO THE OWNER NOT BEING ABLE TO HAVE DISCORD, DO NOT ANNOY ANY STAFF INSIDE OF DISCORD AS THEY ARE NOT THE MAIN CSCL STAFF
                     </p>
                     <template v-if="editors">
                         <h3>List Editors</h3>
