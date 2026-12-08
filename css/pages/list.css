@@ -176,18 +176,20 @@
     opacity: 0.75;
 }
 
-.page-list .meta-container * {
-    line-height: 1.45 !important;
-    height: auto !important;
+.page-list .meta p,
+.page-list .meta h3,
+.page-list .meta li {
+    line-height: 1.5 !important;
 }
 
-.page-list .meta-container h2,
-.page-list .meta-container h3 {
-    margin-top: 1.5rem !important;
-    margin-bottom: 0.75rem !important;
+.page-list .meta h3 {
+    margin-top: 0.75rem !important;
+    margin-bottom: 0.25rem !important;
 }
 
-.page-list .meta-container p {
-    margin-bottom: 1rem !important;
+.page-list .meta .discord-notice {
+    padding: 0.85rem 1rem;
+    background-color: rgba(179, 157, 219, 0.12);
+    border-left: 3px solid var(--color-primary);
+    border-radius: 0.4rem;
 }
-
