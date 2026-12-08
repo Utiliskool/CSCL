@@ -97,16 +97,19 @@ export default {
                     <div class="og">
                         <p class="type-label-md">Website layout made by <a href="https://tsl.pages.dev/" target="_blank">TheShittyList</a></p>
                     </div>
-                    <p>
-                        Welcome to the CSCL! A website ran by Util made for ranking the top hardest control spam challenges! This website is still underdevelopment so some elements may be unpolished or broken.
-                    <p>
-                        NOTICE: DISCORD IS NOT THE OFFICIAL CSCL DISCORD DUE TO THE OWNER NOT BEING ABLE TO HAVE DISCORD, DO NOT ANNOY ANY STAFF INSIDE OF DISCORD AS THEY ARE NOT THE MAIN CSCL STAFF
-                    </p>
+ <p class="type-body">
+    Welcome to the CSCL! A website run by Util made for ranking the hardest control spam challenges! This website is still under development so some elements may be unpolished or broken.
+</p>
+<div class="discord-notice">
+    <p class="type-body">
+        <strong>Notice:</strong> The linked Discord is <strong>not</strong> the official CSCL Discord due to the owner not being able to have Discord. Do not annoy any staff inside of Discord as they are not the main CSCL staff.
+    </p>
+</div>
                     <template v-if="editors">
                         <h3>List Editors</h3>
                         <ol class="editors">
                             <li v-for="editor in editors">
-                                <img :src="\`assets/\${roleIconMap[editor.role]}\${store.dark ? '-dark' : ''}.svg\`" :alt="editor.role">
+                            <img :src="`assets/${roleIconMap[editor.role]}${store.dark ? '-dark' : ''}.svg`" :alt="editor.role">
                                 <a v-if="editor.link" class="type-label-lg link" target="_blank" :href="editor.link">{{ editor.name }}</a>
                                 <p v-else>{{ editor.name }}</p>
                             </li>
