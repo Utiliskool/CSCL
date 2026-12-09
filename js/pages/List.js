@@ -138,7 +138,7 @@ export default {
                         Do not use easy modes, only a record of the unmodified level qualifies.
                     </p>
                     <p>
-                        Once a level falls onto the Legacy List, we accept records for it still.
+                        There is no legacy list, all records will be accepted no matter the rank on the list.
                     </p>
                     <p>
                         If you are caught for cheating completions you will be asked to show all mods when completing levels.
