@@ -142,7 +142,7 @@
     top: 0;
     z-index: 10;
     box-shadow: 0 0 10px rgba(179, 157, 219, 0.18);
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .page-list .list-container .list-search:focus {
