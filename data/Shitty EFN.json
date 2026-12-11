@@ -1,0 +1,89 @@
+{
+    "id": 149473461,
+    "name": "Shitty EFN",
+    "author": "Bepisz",
+    "creators": [],
+    "verifier": "slizyan", 
+    "verification": "https://www.youtube.com/watch?v=5AjqXHyYEhQ",
+    "percentToQualify": 100,
+    "password": "Alternating/CBF",
+    "records": [
+        {
+            "user": "agl0w",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "agl0w",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Ceskaos",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "devcxry",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "grazilol",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        {
+            "user": "hisewi",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "k1ngronnie",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "kazzz",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Kondur",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "noexhomo",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "puck",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "taglerino",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Util",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
+}
