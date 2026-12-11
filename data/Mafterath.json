@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Alternating/CBF",
     "records": [
+        {
+            "user": "Util",
+            "link": "",
+            "percent": 100,
+            "hz": "CBF"
+        }
     ]
 }
