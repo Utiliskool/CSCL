@@ -1,0 +1,42 @@
+{
+    "id": 149871964,
+    "name": "Shitty Unnerfed Mesmerized",
+    "author": "Bepisz",
+    "creators": [],
+    "verifier": "Kondur", 
+    "verification": "https://www.youtube.com/watch?v=5AjqXHyYEhQ",
+    "percentToQualify": 100,
+    "password": "Alternating/CBF",
+    "records": [
+        {
+            "user": "slizyan",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Voidnix",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "VPI4IK",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Zust88",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Util",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
+}
