@@ -1,0 +1,18 @@
+{
+    "id": 147235101,
+    "name": "Shitty solgryn",
+    "author": "RENZO",
+    "creators": [],
+    "verifier": "RENZO", 
+    "verification": "",
+    "percentToQualify": 100,
+    "password": "Alternating/CBF",
+    "records": [
+        {
+            "user": "Util",
+            "link": "",
+            "percent": 100,
+            "hz": "CBF"
+        }
+    ]
+}
