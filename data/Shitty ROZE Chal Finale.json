@@ -1,0 +1,24 @@
+{
+    "id": 151564746,
+    "name": "Shitty ROZE Chal Finale",
+    "author": "Bepisz",
+    "creators": [],
+    "verifier": "slizyan", 
+    "verification": "https://www.youtube.com/watch?v=5AjqXHyYEhQ",
+    "percentToQualify": 100,
+    "password": "Alternating/CBF",
+    "records": [
+        {
+            "user": "Kondur",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Voidnix",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
+}
