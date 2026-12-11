@@ -1,0 +1,37 @@
+{
+    "id": 152773880,
+    "name": "Shitty Wave exe",
+    "author": "Bepisz",
+    "creators": [],
+    "verifier": "Bepisz", 
+    "verification": "https://www.youtube.com/watch?v=lMWK-e9N64Y",
+    "percentToQualify": 100,
+    "password": "Alternating/CBF",
+    "records": [
+        {
+            "user": "Apephy",
+            "link": "https://www.youtube.com/watch?v=n8Lnx21_Tj0",
+            "hz": "CBF",
+            "percent": 100
+    
+        {,
+        }
+            "user": "kazzz",
+            "link": "https://www.youtube.com/watch?v=pkXeRpJXFSA",
+            "hz": "CBF",
+            "percent": 100
+        {,
+        }
+            "user": "Thiaguin",
+            "link": "https://www.youtube.com/watch?v=7Ha0dOXPvow",
+            "hz": "CBF",
+            "percent": 100
+        {,
+        }
+            "user": "Util",
+            "link": "https://www.youtube.com/watch?v=D46w_gP4xBk",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
+}
