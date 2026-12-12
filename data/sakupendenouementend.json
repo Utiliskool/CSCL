@@ -1,0 +1,42 @@
+{
+    "id": 138073137,
+    "name": "sakupendenouementend",
+    "author": "Trist",
+    "creators": [],
+    "verifier": "Trist", 
+    "verification": "",
+    "percentToQualify": 100,
+    "password": "Alternating/CBF",
+    "records": [
+        {
+            "user": "Astroguy",
+            "link": "",
+            "percent": 100,
+            "hz": "CBF"
+        {,
+        }
+            "user": "Blessed",
+            "link": "",
+            "percent": 100,
+            "hz": "CBF"
+        {,
+        }
+            "user": "SmellY",
+            "link": "",
+            "percent": 100,
+            "hz": "CBF"
+        {,
+        }
+            "user": "evnado",
+            "link": "",
+            "percent": 100,
+            "hz": "CBF"
+        {,
+        }
+            "user": "Util",
+            "link": "",
+            "percent": 100,
+            "hz": "CBF"
+        }
+    ]
+}
