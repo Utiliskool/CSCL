@@ -1,42 +1,12 @@
 {
-    "id": 138073137,
-    "name": "sakupendenouementend",
-    "author": "Trist",
-    "creators": [],
-    "verifier": "Trist", 
-    "verification": "",
+    "id": 113421050,
+    "name": "we love wave control",
+    "author": "JayGol",
+    "creators": ["JayGol"],
+    "verifier": "ywuChaos",
+    "verification": "https://www.youtube.com/watch?v=IDxiX5SK7vs",
     "percentToQualify": 100,
     "password": "Alternating/CBF",
     "records": [
-        {
-            "user": "Astroguy",
-            "link": "",
-            "percent": 100,
-            "hz": "CBF"
-        {,
-        }
-            "user": "Blessed",
-            "link": "",
-            "percent": 100,
-            "hz": "CBF"
-        {,
-        }
-            "user": "SmellY",
-            "link": "",
-            "percent": 100,
-            "hz": "CBF"
-        {,
-        }
-            "user": "evnado",
-            "link": "",
-            "percent": 100,
-            "hz": "CBF"
-        {,
-        }
-            "user": "Util",
-            "link": "",
-            "percent": 100,
-            "hz": "CBF"
-        }
     ]
 }
