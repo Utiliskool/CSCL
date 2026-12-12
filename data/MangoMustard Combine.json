@@ -1,0 +1,78 @@
+{
+    "id": 144341858,
+    "name": "MangoMustard Combine",
+    "author": "rob01",
+    "creators": [],
+    "verifier": "rob01",
+    "verification": "",
+    "percentToQualify": "100",
+    "password": "Alternating/CBF",
+    "records": [
+        {
+            "user": "ywuChaos",
+            "link": "https://www.youtube.com/watch?v=sbr2QPEFBKo",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "SLunbulungus",
+            "link": "",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "helomomy",
+            "link": "",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "ad3usgmd",
+            "link": "",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "ArturSPAM24",
+            "link": "",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "swiss",
+            "link": "https://www.youtube.com/watch?v=sbr2QPEFBKo",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "CoffeeChips",
+            "link": "",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "Noicy",
+            "link": "",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "MateiNBN",
+            "link": "",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "Andygames92",
+            "link": "",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "wucaf",
+            "link": "",
+            "hz": 240,
+            "percent": 100
+        }
+    ]
+}
