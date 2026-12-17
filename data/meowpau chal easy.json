@@ -55,7 +55,12 @@
             "link": "https://www.youtube.com/watch?v=57VymVu9090&t=185s",
             "percent": 100,
             "hz": "CBF"
-
+        },
+        {
+            "user": "ArturGD24",
+            "link": "https://www.youtube.com/watch?v=RS3a3H_O7nU",
+            "percent": 100,
+            "hz": "CBF"
         }
     ]
 }
