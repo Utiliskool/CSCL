@@ -102,7 +102,7 @@ export default {
 </p>
 <div class="discord-notice">
     <p class="type-body">
-        <strong>Notice:</strong> The linked Discord is <strong>not</strong> the official CSCL Discord due to the owner not being able to have Discord. Do not annoy any staff inside of Discord as they are not the main CSCL staff.
+        <strong>Notice:</strong> The linked Discord is <bold>not</bold> the official CSCL Discord due to the owner not being able to have Discord. Do not annoy any staff inside of Discord as they are not the main CSCL staff.
     </p>
 </div>
                     <template v-if="editors">
