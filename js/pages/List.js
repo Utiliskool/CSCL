@@ -100,10 +100,6 @@ export default {
  <p class="type-body">
     Welcome to the CSCL! A website run by Util made for ranking the hardest control spam challenges! This website is still under development so some elements may be unpolished or broken.
 </p>
-<div class="discord-notice">
-    <p class="type-body">
-        <strong>Notice:</strong> The linked Discord is <strong>not</strong> the official CSCL Discord due to the owner not being able to have Discord. Do not annoy any staff inside of Discord as they are not the main CSCL staff.
-    </p>
 </div>
                     <template v-if="editors">
                         <h3>List Editors</h3>
