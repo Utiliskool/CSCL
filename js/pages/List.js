@@ -100,16 +100,25 @@ export default {
  <p class="type-body">
     Welcome to the CSCL! A website run by Util made for ranking the hardest control spam challenges! This website is still under development so some elements may be unpolished or broken.
 </p>
+<div className="meta-editors">
+    <h3>List Editors</h3>
+    {editors.map((editor, i) => (
+        <li key={i}>
+            <img
+                src={`/assets/${roleIconMap[editor.role]}.svg`}
+                alt={editor.role}
+            />
+            {editor.link ? (
+                <a className="type-label-lg link" target="_blank" href={editor.link}>
+                    {editor.name}
+                </a>
+            ) : (
+                <p className="type-label-lg">{editor.name}</p>
+            )}
+        </li>
+    ))}
 </div>
-                    <template v-if="editors">
-                        <h3>List Editors</h3>
-                        <ol class="editors">
-                            <li v-for="editor in editors">
-                            <img :src="'assets/' + roleIconMap[editor.role] + (store.dark ? '-dark' : '') + '.svg'" :alt="editor.role">
-                                <a v-if="editor.link" class="type-label-lg link" target="_blank" :href="editor.link">{{ editor.name }}</a>
-                                <p v-else>{{ editor.name }}</p>
-                            </li>
-                        </ol>
+
                     </template>
                     <h3>Submission Rules</h3>
                     <p>
