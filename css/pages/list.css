@@ -175,14 +175,3 @@
     padding: 0 !important;
     opacity: 0.75;
 }
-
-.page-list .meta p,
-.page-list .meta h3,
-.page-list .meta li {
-    line-height: 1.5 !important;
-}
-
-.page-list .meta h3 {
-    margin-top: 0.75rem !important;
-    margin-bottom: 0.25rem !important;
-}
