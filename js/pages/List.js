@@ -103,7 +103,7 @@ export default {
                         <h3>List Editors</h3>
                         <ol class="meta-editors">
                             <li v-for="editor in editors">
-                                <img :src="'assets/' + roleIconMap[editor.role] + (store.dark ? '-dark' : '') + '.svg'" :alt="editor.role" />
+                                <img :src="'assets/' + roleIconMap[editor.role] + (store.dark ? '-dark' : '') + '.svg'" :alt="editor.role" style="height: 1.5rem; width: 1.5rem;" />
                                 <a v-if="editor.link" class="type-label-lg link" target="_blank" :href="editor.link">{{ editor.name }}</a>
                                 <p v-else>{{ editor.name }}</p>
                             </li>
