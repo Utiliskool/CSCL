@@ -97,7 +97,7 @@ export default {
                         <p class="type-label-md">Website layout made by <a href="https://tsl.pages.dev/" target="_blank">TheShittyList</a></p>
                     </div>
                     <p class="type-body">
-                        Welcome to the CSCL! A website run by Util made for ranking the hardest control spam challenges! This website is still under development so some elements may be unpolished or broken.
+                        Welcome to the CSCL! A website run by Util made for ranking the hardest control spam challenges! This website is still under development so some elements may be unpolished or broken, May the GWA SCL rest in peace.
                     </p>
                     <template v-if="editors">
                         <h3>List Editors</h3>
