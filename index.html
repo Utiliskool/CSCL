@@ -46,6 +46,46 @@
         <script src="https://unpkg.com/vue@3.2.31/dist/vue.global.js"></script>
         <script src="https://unpkg.com/vue-router@4.0.14/dist/vue-router.global.prod.js"></script>
         <script type="module" src="js/main.js"></script>
+        <script>
+window.addEventListener('load', () => {
+  const canvas = document.getElementById('snow-canvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let w = canvas.width = window.innerWidth;
+  let h = canvas.height = window.innerHeight;
+
+  const flakes = Array.from({ length: 65 }, () => ({
+    x: Math.random() * w,
+    y: Math.random() * h,
+    r: Math.random() * 2.5 + 1,
+    vy: Math.random() * 1 + 0.4,
+    vx: Math.random() * 0.6 - 0.3,
+    o: Math.random() * 0.5 + 0.25
+  }));
+
+  window.addEventListener('resize', () => {
+    w = canvas.width = window.innerWidth;
+    h = canvas.height = window.innerHeight;
+  });
+
+  function draw() {
+    ctx.clearRect(0, 0, w, h);
+    for (const f of flakes) {
+      ctx.beginPath();
+      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(255, 255, 255, ${f.o})`;
+      ctx.fill();
+      f.y += f.vy;
+      f.x += f.vx;
+      if (f.y > h) { f.y = -5; f.x = Math.random() * w; }
+      if (f.x > w) f.x = 0;
+      if (f.x < 0) f.x = w;
+    }
+    requestAnimationFrame(draw);
+  }
+  draw();
+});
+</script>
     </head>
     <body id="app">
         <header :class="{ dark: store.dark }">
@@ -90,44 +130,5 @@
         </header>
         <router-view :class="{ dark: store.dark }"></router-view>
         <canvas id="snow-canvas" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999;"></canvas>
-<script>
-(() => {
-  const canvas = document.getElementById('snow-canvas');
-  const ctx = canvas.getContext('2d');
-  let w = canvas.width = window.innerWidth;
-  let h = canvas.height = window.innerHeight;
-
-  const flakes = Array.from({ length: 65 }, () => ({
-    x: Math.random() * w,
-    y: Math.random() * h,
-    r: Math.random() * 2.5 + 1,
-    vy: Math.random() * 1 + 0.4,
-    vx: Math.random() * 0.6 - 0.3,
-    o: Math.random() * 0.5 + 0.25
-  }));
-
-  window.addEventListener('resize', () => {
-    w = canvas.width = window.innerWidth;
-    h = canvas.height = window.innerHeight;
-  });
-
-  function draw() {
-    ctx.clearRect(0, 0, w, h);
-    for (const f of flakes) {
-      ctx.beginPath();
-      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(255, 255, 255, ${f.o})`;
-      ctx.fill();
-      f.y += f.vy;
-      f.x += f.vx;
-      if (f.y > h) { f.y = -5; f.x = Math.random() * w; }
-      if (f.x > w) f.x = 0;
-      if (f.x < 0) f.x = w;
-    }
-    requestAnimationFrame(draw);
-  }
-  draw();
-})();
-</script>
     </body>
 </html>
