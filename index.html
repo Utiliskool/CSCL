@@ -46,7 +46,7 @@
         <script src="https://unpkg.com/vue@3.2.31/dist/vue.global.js"></script>
         <script src="https://unpkg.com/vue-router@4.0.14/dist/vue-router.global.prod.js"></script>
         <script type="module" src="js/main.js"></script>
-        <script>
+<script>
 window.addEventListener('load', () => {
   const canvas = document.getElementById('snow-canvas');
   if (!canvas) return;
@@ -54,13 +54,13 @@ window.addEventListener('load', () => {
   let w = canvas.width = window.innerWidth;
   let h = canvas.height = window.innerHeight;
 
-  const flakes = Array.from({ length: 65 }, () => ({
+  const flakes = Array.from({ length: 220 }, () => ({
     x: Math.random() * w,
     y: Math.random() * h,
-    r: Math.random() * 2.5 + 1,
-    vy: Math.random() * 1 + 0.4,
-    vx: Math.random() * 0.6 - 0.3,
-    o: Math.random() * 0.5 + 0.25
+    r: Math.random() * 3.5 + 1.2,
+    vy: Math.random() * 2.2 + 0.8,
+    vx: Math.random() * 1.2 - 0.6,
+    o: Math.random() * 0.6 + 0.35
   }));
 
   window.addEventListener('resize', () => {
