@@ -49,10 +49,14 @@
 <script>
 window.addEventListener('load', () => {
   const canvas = document.getElementById('snow-canvas');
-  if (!canvas) return;
+  const toggle = document.getElementById('snow-toggle');
+  if (!canvas || !toggle) return;
+
   const ctx = canvas.getContext('2d');
   let w = canvas.width = window.innerWidth;
   let h = canvas.height = window.innerHeight;
+  let snowOn = localStorage.getItem('cscl-snow') !== 'off';
+  let rafId = null;
 
   const flakes = Array.from({ length: 220 }, () => ({
     x: Math.random() * w,
@@ -69,6 +73,7 @@ window.addEventListener('load', () => {
   });
 
   function draw() {
+    if (!snowOn) return;
     ctx.clearRect(0, 0, w, h);
     for (const f of flakes) {
       ctx.beginPath();
@@ -81,9 +86,27 @@ window.addEventListener('load', () => {
       if (f.x > w) f.x = 0;
       if (f.x < 0) f.x = w;
     }
-    requestAnimationFrame(draw);
+    rafId = requestAnimationFrame(draw);
   }
-  draw();
+
+  function updateUI() {
+    toggle.textContent = snowOn ? 'Snow: ON' : 'Snow: OFF';
+    canvas.style.display = snowOn ? 'block' : 'none';
+    if (snowOn) {
+      draw();
+    } else {
+      cancelAnimationFrame(rafId);
+      ctx.clearRect(0, 0, w, h);
+    }
+  }
+
+  toggle.addEventListener('click', () => {
+    snowOn = !snowOn;
+    localStorage.setItem('cscl-snow', snowOn ? 'on' : 'off');
+    updateUI();
+  });
+
+  updateUI();
 });
 </script>
     </head>
@@ -130,5 +153,6 @@ window.addEventListener('load', () => {
         </header>
         <router-view :class="{ dark: store.dark }"></router-view>
         <canvas id="snow-canvas" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999;"></canvas>
+        <button id="snow-toggle" style="position:fixed;bottom:16px;right:16px;z-index:10000;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,0.25);background:rgba(20,20,28,0.85);color:#fff;font-size:13px;font-weight:600;cursor:pointer;backdrop-filter:blur(6px);">Snow: ON</button>
     </body>
 </html>
