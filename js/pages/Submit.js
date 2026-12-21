@@ -99,7 +99,7 @@ template: `
                     <button @click="resetForm" style="margin-top: 1rem; padding: 0.5rem 1rem; border-radius: 6px; border: none; background: var(--color-primary, #4f8cff); color: #fff; cursor: pointer;">
                         Submit Another
                     </button>
-                </div>
             </div>
         </div>
     `,
+};
