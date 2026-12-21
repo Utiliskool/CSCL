@@ -92,7 +92,7 @@ export default {
 
             <div v-else style="padding: 1.5rem; border-radius: 8px; background: rgba(20,20,28,0.85); border: 1px solid rgba(255,255,255,0.2);">
                 <h2>Record Sent!</h2>
-                <p style="opacity: 0.85;">Thanks—your submission has been sent to the CSCL list team for review.</p>
+                <p style="opacity: 0.85;">Submission Sent.</p>
                 <button @click="resetForm" style="margin-top: 1rem; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer;">
                     Submit Another
                 </button>
