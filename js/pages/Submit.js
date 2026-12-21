@@ -61,7 +61,7 @@ export default {
 
                 <div>
                     <label style="display: block; margin-bottom: 0.35rem; font-weight: 600;">Level Name</label>
-                    <input v-model="form.level" type="text" required placeholder="e.g. SoundCloud Workshop"
+                    <input v-model="form.level" type="text" required placeholder="e.g. The Cookie Crumble"
                         style="width: 100%; padding: 0.65rem; border-radius: 6px; border: 1px solid rgba(255,255,255,0.2); background: rgba(20,20,28,0.85); color: #fff;" />
                 </div>
 
