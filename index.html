@@ -58,7 +58,7 @@ window.addEventListener('load', () => {
   let snowOn = localStorage.getItem('cscl-snow') !== 'off';
   let rafId = null;
 
-  const flakes = Array.from({ length: 700 }, () => ({
+  const flakes = Array.from({ length: 1000 }, () => ({
     x: Math.random() * w,
     y: Math.random() * h,
     r: Math.random() * 3.5 + 1.2,
